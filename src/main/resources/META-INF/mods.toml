@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT License"
+issueTrackerURL="https://github.com/your-org/playerex-forge/issues"
+
+[[mods]]
+modId="playerex"
+version="${file.jarVersion}"
+displayName="Player Ex (Gygax Fork)"
+displayURL="https://github.com/your-org/playerex-forge"
+logoFile="logo.png"
+credits="CleverNucleus: Original code; LukeGrahamLandry: Forge port; Gygax: 1.20.1 port"
+authors="CleverNucleus, LukeGrahamLandry, Gygax"
+
+description='''
+D&D-style RPG attributes for players: Constitution, Strength, Dexterity, Intelligence, and Luck.
+Each stat affects derived attributes like health, damage, crit chance, resistances, and more.
+Forked and ported to Forge 1.20.1 for the Gygax AI DM modpack.
+'''
+
+[[dependencies.playerex]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.playerex]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
